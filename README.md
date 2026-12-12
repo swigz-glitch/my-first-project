@@ -1,2 +1,3 @@
-# my-first-project
-Learning Github
+# # About me
+I am Learning Github
+-Create a repository
